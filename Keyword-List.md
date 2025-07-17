@@ -8,7 +8,7 @@ Existing Keywords:
 - [Clear Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Clear%20Text)
 - [Click A Point](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20A%20Point) *DEPRECATED!!* Since selenium v4, use other keywords.
 - [Click Alert Button](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Alert%20Button)
-- [Click Button](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Button) *DEPRECATED!!* in selenium v4, use `Click Element` keyword.
+- ~~[Click Button](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Button) *DEPRECATED!!* in selenium v4, use `Click Element` keyword.~~
 - [Click Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Element)
 - [Click Element At Coordinates](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Element%20At%20Coordinates)  *DEPRECATED!!* Since selenium v4, use other keywords.
 - [Click Text](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Click%20Text)
