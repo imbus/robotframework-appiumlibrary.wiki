@@ -118,5 +118,7 @@ Existing Keywords:
 - [Wait Until Page Does Not Contain](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Does%20Not%20Contain)
 - [Wait Until Page Does Not Contain Element](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Wait%20Until%20Page%20Does%20Not%20Contain%20Element)
 - [Xpath Should Match X Times](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Xpath%20Should%20Match%20X%20Times)
-- [Zoom](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Zoom)
+- [Zoom](https://serhatbolsu.github.io/robotframework-appiumlibrary/AppiumLibrary.html#Zoom) - DEPRECATED!! Zooms in on an element a certain amount.
+
+
 
